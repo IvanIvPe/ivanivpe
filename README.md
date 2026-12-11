@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/pesicivan"><img src="https://img.shields.io/badge/LinkedIn-pesicivan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.ivanpesic.net"><img src="https://img.shields.io/badge/Portfolio-ivanpesic.net-0D1117?style=for-the-badge&logo=googlechrome&logoColor=2DD4BF" alt="Portfolio" /></a>
+  <a href="https://www.ivanpesic.net"><img src="https://img.shields.io/badge/Portfolio-ivanpesic.net-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:pesicivan2002@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -20,7 +20,7 @@ Frontend Developer from Niš, Serbia, with 1+ year of professional experience bu
 
 - 💼 **Boopro Technology:** started as an intern, moved to a full-time Frontend Developer role after 6 months
 - 🚚 Built the complete frontend of a **truck management system** for a US client, as one of two frontend developers
-- 🧮 Built **load cost and tour cost calculators** for a US trucking company's operations platform
+- 📊 Built **load cost and tour cost calculators** for a US trucking company's operations platform
 - 🎓 BSc in Software and Information Engineering, Singidunum University
 - 🤖 I use AI coding tools such as Claude Code every day and hold 5 Anthropic certifications
 - 🔭 **Open to frontend developer roles:** remote, hybrid or on-site in Serbia
