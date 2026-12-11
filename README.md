@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/IvanIvPe">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3500&pause=900&color=2DD4BF&center=true&vCenter=true&width=560&lines=Frontend+Developer;React+%C2%B7+Next.js+%C2%B7+TypeScript;Building+scalable%2C+high-performance+web+apps" alt="Frontend Developer · React · Next.js · TypeScript" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3500&pause=900&color=2DD4BF&center=true&vCenter=true&width=620&lines=Software+Engineer+%C2%B7+Full-Stack+%26+AI;Building+full-stack+web+apps+with+AI+inside;Growing+toward+forward-deployed+engineering" alt="Software Engineer · Full-Stack & AI" />
   </a>
 </p>
 
@@ -16,29 +16,43 @@
 
 ### About me
 
-Frontend Developer from Niš, Serbia, with 1+ year of professional experience building production web apps with **React, Next.js and TypeScript**.
+Full-stack engineer from Niš, Serbia. I build web apps and bring AI into real products. My foundation is modern web development with **React, Next.js and TypeScript**, and I'm growing toward **forward-deployed engineering**: working close to clients, connecting AI to their data and shipping solutions that solve real problems.
 
-- 💼 **Boopro Technology:** started as an intern, moved to a full-time Frontend Developer role after 6 months
-- 🚚 Built the complete frontend of a **truck management system** for a US client, as one of two frontend developers
-- 📊 Built **load cost and tour cost calculators** for a US trucking company's operations platform
+- 💼 **Boopro Technology:** 1+ year building web platforms for US trucking clients, from intern to full-time engineer
+- 🚚 Built the complete frontend of a **truck management system**, as one of two engineers on the frontend
+- 📊 Built **load cost and tour cost calculators** for a trucking operations platform and integrated various APIs
+- 🌐 **Freelance web developer** before Boopro: built websites for clients, working with them directly from requirements to launch
+- 🎮 **Independent game developer:** built mobile mini games and Roblox games on my own, from idea to playable game
+- 🛠️ On my own I build **full-stack projects**: Node.js backends, MySQL and MongoDB, Python services
+- 🤖 I work with **AI coding agents** like Claude Code every day, hold 5 Anthropic certifications (agent skills, subagents, Claude Code) and I'm working toward more
 - 🎓 BSc in Software and Information Engineering, Singidunum University
-- 🤖 I use AI coding tools such as Claude Code every day and hold 5 Anthropic certifications
-- 🔭 **Open to frontend developer roles:** remote, hybrid or on-site in Serbia
+- 🔭 **Open to full-stack and AI engineering roles**, growing toward forward-deployed engineering: remote, hybrid or on-site in Serbia
 
 ---
 
 ### Tech stack
 
-**Daily drivers**
+**Frontend**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&perline=10" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,angular,vue,html,css&perline=10" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Angular, Vue, HTML, CSS" />
 </p>
 
-**Also worked with**
+**Backend & data**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=angular,vue,nodejs,bootstrap,py,java,php,mysql,mongodb,git,github&perline=11" alt="Angular, Vue, Node.js, Bootstrap, Python, Java, PHP, MySQL, MongoDB, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=nodejs,py,java,php,mysql,mongodb&perline=10" alt="Node.js, Python, Java, PHP, MySQL, MongoDB" />
+</p>
+
+**AI & tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,linux&perline=10" alt="Git, GitHub, Linux" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/AI_agents-0D1117?style=for-the-badge&logo=probot&logoColor=2DD4BF" alt="AI agents" />
+  <img src="https://img.shields.io/badge/Rasa-5A17EE?style=for-the-badge&logo=rasa&logoColor=white" alt="Rasa" />
+  <img src="https://img.shields.io/badge/Roblox_Studio-000000?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox Studio" />
 </p>
 
 ---
@@ -47,10 +61,10 @@ Frontend Developer from Niš, Serbia, with 1+ year of professional experience bu
 
 | Project | Stack | What it does |
 | --- | --- | --- |
-| [SpaceX Explorer](https://github.com/IvanIvPe/spacex-explorer) | Next.js · React | Browse SpaceX launches and missions using the public SpaceX API |
-| [Car Store](https://github.com/IvanIvPe/car-store) | Angular · TypeScript · Python · Rasa | Car sales app with a custom Rasa chatbot built into the frontend to guide users through the purchase flow |
-| [Clothing Store](https://github.com/IvanIvPe/Clothing-Store) | Angular · TypeScript · Tailwind CSS | E-commerce frontend |
+| [Car Store](https://github.com/IvanIvPe/car-store) | Angular · TypeScript · Python · Rasa | Full-stack car sales app with a custom Rasa chatbot built into the frontend to guide users through the purchase flow |
 | [Watch Shop](https://github.com/IvanIvPe/watch-shop-frontend) | Vue · TypeScript · Node.js | Storefront with a separate Node.js backend |
+| [SpaceX Explorer](https://github.com/IvanIvPe/spacex-explorer) | Next.js · React | Browse SpaceX launches and missions using the public SpaceX API |
+| [Clothing Store](https://github.com/IvanIvPe/Clothing-Store) | Angular · TypeScript · Tailwind CSS | E-commerce web app |
 
 > Client work from Boopro Technology is private and not shown here.
 
