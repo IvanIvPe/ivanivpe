@@ -18,9 +18,9 @@
 
 Full-stack engineer from Niš, Serbia. I build web apps and bring AI into real products. My foundation is modern web development with **React, Next.js and TypeScript**, and I'm growing toward **forward-deployed engineering**: working close to clients, connecting AI to their data and shipping solutions that solve real problems.
 
-- 💼 **Boopro Technology:** 1+ year building web platforms for US trucking clients, from intern to full-time engineer
-- 🚚 Built the complete frontend of a **truck management system**, as one of two engineers on the frontend
-- 📊 Built **load cost and tour cost calculators** for a trucking operations platform and integrated various APIs
+- 💼 **Boopro Technology:** 1+ year building web platforms for trucking and logistics clients in the US and Europe, from intern to full-time engineer
+- 🚚 Built the complete frontend of a **fleet maintenance system for trucks and trailers**, as one of two engineers on the frontend
+- 📊 Built **load cost and tour cost calculators** for a logistics company's transport management system and integrated various APIs
 - 🌐 **Freelance web developer** before Boopro: built websites for clients, working with them directly from requirements to launch
 - 🎮 **Independent game developer:** built mobile mini games and Roblox games on my own, from idea to playable game
 - 🛠️ On my own I build **full-stack projects**: Node.js backends, MySQL and MongoDB, Python services
@@ -57,7 +57,19 @@ Full-stack engineer from Niš, Serbia. I build web apps and bring AI into real p
 
 ---
 
-### Selected projects
+### Client work (private code)
+
+| Project | Stack | What I did |
+| --- | --- | --- |
+| 🚚 Fleet maintenance platform for a US trucking company | React · Next.js · TypeScript | Built the complete frontend with one other developer: preventive maintenance, DOT inspections, work orders, parts and cost tracking |
+| 📦 Transport management system for a European logistics company | React · Next.js · TypeScript | Built the load cost and tour cost calculators, plus features and bug fixes |
+| 📅 Bilingual booking platform for salons, restaurants and service businesses | Next.js · React · TypeScript | Frontend work as part of the team |
+| 🏢 Coworking space website | React · Next.js · TypeScript | Frontend work as part of the team |
+| 💻 Software agency website | React · Next.js · TypeScript | Frontend work as part of the team |
+
+---
+
+### Personal projects
 
 | Project | Stack | What it does |
 | --- | --- | --- |
@@ -66,7 +78,7 @@ Full-stack engineer from Niš, Serbia. I build web apps and bring AI into real p
 | [SpaceX Explorer](https://github.com/IvanIvPe/spacex-explorer) | Next.js · React | Browse SpaceX launches and missions using the public SpaceX API |
 | [Clothing Store](https://github.com/IvanIvPe/Clothing-Store) | Angular · TypeScript · Tailwind CSS | E-commerce web app |
 
-> Client work from Boopro Technology is private and not shown here.
+> More in [my repositories](https://github.com/IvanIvPe?tab=repositories): React and Next.js apps, a chess game, Android apps in Java and university projects.
 
 ---
 
